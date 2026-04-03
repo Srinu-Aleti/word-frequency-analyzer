@@ -1,0 +1,9 @@
+target/
+project/
+.bsp/
+.idea/
+.metals/
+.bloop/
+*.class
+*.log
+.DS_Store
